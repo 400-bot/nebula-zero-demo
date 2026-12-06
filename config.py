@@ -1,0 +1,3 @@
+AWS_ACCESS_KEY=AKIAABCDEFGHIJKLMNOP
+DB_PASSWORD="SuperSecret123"
+api_key = "AIzaSyA1234567890abcdefghijklmnopqrstu"
