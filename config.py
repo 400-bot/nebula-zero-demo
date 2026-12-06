@@ -1,3 +1,4 @@
 AWS_ACCESS_KEY=AKIAABCDEFGHIJKLMNOP
 DB_PASSWORD="SuperSecret123"
 api_key = "AIzaSyA1234567890abcdefghijklmnopqrstu"
+NEW_TOKEN = "ghp_AaaabbbbccccddddDDDD0000111122223333"
